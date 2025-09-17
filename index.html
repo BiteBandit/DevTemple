@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">  
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevTemple</title>
+    <link rel="stylesheet" href="styles.css">
+    <linkrel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/.min.css"/>
+    <script src="script.js" defer></script>
+    <script src="https://kit.fontawesome.com/a076d05399" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script id="mcjs">!function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/0d7dbf23810cb9b8574d30f38/e9abc53965e95403e52a09261.js");</script>
+</head>
+<body>
+  
+    <!--NavBar-->
+    <nav class="navbar">
+        <div class="container">   
+        <h1 class="logo">DevTemple</h1>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        </div>
+    </nav>
+
+    <!--Hero Section-->
+    <section class="hero">
+        <div class="container">
+            <h2 class="fade-up">Welcome to DevTemple</h2>
+            <p>Your one-stop hub for web templates, codes snippets, and professional development services.</p>
+            <a href="#contact" class="btn">Enter the Temple</a>
+        </div>
+    </section>
+
+    <!--About Section-->
+    <section id="about" class="about fade-up">
+        <div class="container">
+            <h2>About DevTemple</h2>
+            <p>DevTemple is your gateway to professional web development resources. We connect clients and developers, providing a marketplace for templates, UI components, and code snippets. Our mission is to empower creators by offering ready-made solutions while giving developers a platform to showcase their work. Whether you need a fully-built website, custom buttons, or navigation components, DevTemple makes building web projects faster, easier, and professional.</p>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact fade-up">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Have a project in mind? Reach out and we'll bring it to life</p>
+            <form id="contactForm" action="https://formspree.io/f/mqadoyyl" method="POST">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Your Email" required>
+                <textarea id="message" placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+            <p id="formStatus"></p>
+        </div>
+    </section>
+
+    <!--scroll to up-->
+    <button id="scrollTopBtn">↑</button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 DevTemple. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
